@@ -1,3 +1,3 @@
 console.log("----------------");
-console.log("soy el fichero b");
+console.log("fichero b en main");
 console.log("----------------");
