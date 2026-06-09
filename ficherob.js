@@ -1,3 +1,3 @@
-console.log("----------------");
-console.log("fichero b en main");
-console.log("----------------");
+console.log("+++++++++++++++++++++");
+console.log("soy el fichero b, también cambiado");
+console.log("+++++++++++++++++++++");
